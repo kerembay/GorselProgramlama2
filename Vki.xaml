@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MobilUygulama.Vki"
+             Title="Vücut Kitle İndeksi"
+             BackgroundColor="#E3F2FD">
+
+    <VerticalStackLayout Spacing="20" Padding="20">
+
+        <Frame BackgroundColor="#1565C0" CornerRadius="15" Padding="15" HasShadow="True">
+            <Label Text="VKİ Hesaplama" 
+                   TextColor="White" 
+                   FontSize="22" 
+                   FontAttributes="Bold" 
+                   HorizontalOptions="Center"/>
+        </Frame>
+
+        <Label Text="Formül: Kilo / (Boy * Boy)" 
+               TextColor="#1565C0" 
+               HorizontalOptions="Center"
+               FontSize="14"
+               FontAttributes="Italic"/>
+
+        <Frame BackgroundColor="White" BorderColor="#1565C0" CornerRadius="10" Padding="15" HasShadow="False">
+            <VerticalStackLayout>
+                <Label Text="Kilonuz (kg):" TextColor="#0D47A1" FontAttributes="Bold"/>
+                <Label x:Name="LblKilo" Text="70" FontSize="18" FontAttributes="Bold" TextColor="Black"/>
+                <Slider x:Name="SliderKilo" Minimum="30" Maximum="200" Value="70" 
+                        ValueChanged="DegerDegisti" 
+                        MinimumTrackColor="#1565C0" ThumbColor="#0D47A1"/>
+            </VerticalStackLayout>
+        </Frame>
+
+        <Frame BackgroundColor="White" BorderColor="#1565C0" CornerRadius="10" Padding="15" HasShadow="False">
+            <VerticalStackLayout>
+                <Label Text="Boyunuz (cm):" TextColor="#0D47A1" FontAttributes="Bold"/>
+                <Label x:Name="LblBoy" Text="170" FontSize="18" FontAttributes="Bold" TextColor="Black"/>
+                <Slider x:Name="SliderBoy" Minimum="100" Maximum="250" Value="170" 
+                        ValueChanged="DegerDegisti" 
+                        MinimumTrackColor="#1565C0" ThumbColor="#0D47A1"/>
+            </VerticalStackLayout>
+        </Frame>
+
+        <Frame BackgroundColor="White" BorderColor="#1565C0" CornerRadius="15" Padding="20" Margin="0,10,0,0" HasShadow="True">
+            <VerticalStackLayout HorizontalOptions="Center">
+                <Label Text="VKİ Değeriniz:" TextColor="Gray"/>
+                <Label x:Name="LblSonuc" Text="0" FontSize="48" FontAttributes="Bold" TextColor="#1565C0" HorizontalOptions="Center"/>
+                <Label x:Name="LblDurum" Text="..." FontSize="20" FontAttributes="Bold" TextColor="#D32F2F" HorizontalOptions="Center"/>
+            </VerticalStackLayout>
+        </Frame>
+
+    </VerticalStackLayout>
+</ContentPage>

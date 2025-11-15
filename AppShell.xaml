@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="MobilUygulama.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:MobilUygulama"
+    
+    Title=""
+    Shell.FlyoutBehavior="Flyout" 
+    Shell.BackgroundColor="#1565C0" 
+    Shell.TitleColor="White">
+    <Shell.FlyoutHeader>
+        <VerticalStackLayout BackgroundColor="#0D47A1" Padding="20" HeightRequest="100">
+            <Label Text="Menü" TextColor="White" FontSize="24" FontAttributes="Bold"/>
+        </VerticalStackLayout>
+    </Shell.FlyoutHeader>
+
+    <FlyoutItem Title="Ana Sayfa" Icon="ev.png">
+        <ShellContent ContentTemplate="{DataTemplate local:MainPage}" Route="MainPage" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Kredi Hesaplama" Icon="kredi.png">
+        <ShellContent ContentTemplate="{DataTemplate local:KrediHesaplama}" Route="KrediHesaplama" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Vücut Kitle İndeksi" Icon="vki.png">
+        <ShellContent ContentTemplate="{DataTemplate local:Vki}" Route="Vki" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Renk Seçici" Icon="renk.png">
+        <ShellContent ContentTemplate="{DataTemplate local:RenkSecme}" Route="RenkSecme" />
+    </FlyoutItem>
+
+</Shell>
